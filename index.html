@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorador Colégio Garcez</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <!-- Logo principal do Colégio -->
+            <img src="LogoGarcez.webp" alt="Logo Colégio Garcez" class="logo-img">
+            <h1>Colégio Garcez</h1>
+            <p>Conheça nossas instalações interativas</p>
+        </header>
+
+        <div class="botoes-ambientes">
+            <button onclick="selecionarAmbiente('biblioteca')">📚 Biblioteca</button>
+            <button onclick="selecionarAmbiente('quadra')">🏀 Quadra</button>
+            <button onclick="selecionarAmbiente('informatica')">💻 Informática</button>
+        </div>
+
+        <div class="painel" id="painel-info">
+            <!-- Imagem da estrutura do Colégio -->
+            <img src="colegiogarcez.webp" alt="Foto do Colégio Garcez" class="fachada-img">
+            
+            <h2 id="nome-lugar">Biblioteca Garcez</h2>
+            <p id="detalhe-lugar">Um acervo completo com milhares de livros e espaço silencioso para estudos individuais ou em grupo.</p>
+            <button class="btn-acao" onclick="executarAcao()">Realizar Atividade</button>
+            <div id="resultado-acao" class="status"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
